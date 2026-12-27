@@ -11,5 +11,5 @@ jobs:
       - uses: p4p1/tryhackme-badge-workflow@main
         with:
           username: '<laurasmall56>'
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} 
           
